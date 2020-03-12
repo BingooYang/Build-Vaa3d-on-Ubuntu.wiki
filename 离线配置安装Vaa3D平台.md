@@ -1,0 +1,33 @@
+0 准备
+
+一 安装Qt-4.7.3
+1.将qt-4.7.3.linux64.tar.gz文件解压到本地
+2.将解压的文件复制到/usr/local,复制完成后目录为/usr/local/Trolltech//Qt-4.7.3/bin/qmake
+sudo cp -r  /home/bingoo/Downloads/Vaa3D/qt-4.7.3.linux64/Trolltech   /usr/local
+3.回到主目录，设置启动项
+cd
+sudo gedit .bashrc
+在.bashrc文件中添加如下文字
+export PATH="/usr/local/Trolltech/Qt-4.7.3/bin:$PATH"
+4.查看是否安装好
+qmake --version
+
+二  安装相关软件
+1.安装指令
+$ sudo apt-get install gcc-4.8
+$ sudo apt-get install g++-4.8
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.8
+2.确认是否安装好
+$ sudo apt-get install mesa-common-dev
+$ sudo apt-get install libglu1-mesa-dev
+3.安装 libhdf5-dev
+sudo apt-get install libhdf5-dev
+
+三 安装Vaa3D
+1.解压
+将v3d_external.rar和vaa3d_tools.rar解压到本地
+如果出现parsing filters is unsupported错误
+则sudo apt-get install unrar
+sudo apt-get install unar
+2.移动到home文件夹路径下
+3.
