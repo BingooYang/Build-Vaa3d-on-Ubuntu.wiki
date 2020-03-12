@@ -30,4 +30,14 @@ sudo apt-get install libhdf5-dev
 则sudo apt-get install unrar
 sudo apt-get install unar
 2.移动到home文件夹路径下
-3.
+3.建立链接
+cd vaa3d_tools
+ln -s ../v3d_external/v3d_main v3d_main
+ln -s ../v3d_external/bin bin
+cd ../v3d_external
+ln -s ../vaa3d_tools/released_plugins released_plugins_more
+4.编译
+先给/v3d_external目录下的build.linux授权
+sudo chmod 777 build.linux
+然后编译
+./build.linux
