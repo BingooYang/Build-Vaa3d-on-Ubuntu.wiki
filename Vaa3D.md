@@ -77,10 +77,12 @@ vaa3d_tools压缩文件
 
 #### 4.编译  
 
-先给/v3d_external目录下的build.linux授权  
+#### 1.先给/v3d_external目录下的build.linux授权  
 
     sudo chmod 777 build.linux  
 
 然后编译  
 
     ./build.linux
+#### 2.出现下图问题  
+![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p1.png)
