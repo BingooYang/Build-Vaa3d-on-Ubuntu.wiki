@@ -83,6 +83,6 @@ vaa3d_tools压缩文件
 
 然后编译  
 
-    ./build.linux
+    ./build.linux j4
 #### 2.出现下图问题  
 ![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p1.png)
