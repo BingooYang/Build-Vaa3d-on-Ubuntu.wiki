@@ -11,7 +11,7 @@ vaa3d_tools压缩文件
 
 #### 1.将qt-4.7.3.linux64.tar.gz文件解压到本地  
 
-#### 2.将解压的文件复制到/usr/local,复制完成后目录为/usr/local/Trolltech//Qt-4.7.3/bin/qmake  
+#### 2.执行以下命令将解压的文件复制到/usr/local,复制完成后目录为/usr/local/Trolltech//Qt-4.7.3/bin/qmake  
 
     sudo cp -r  /home/bingoo/Downloads/Vaa3D/qt-4.7.3.linux64/Trolltech   /usr/local  
 
