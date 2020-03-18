@@ -28,6 +28,8 @@ vaa3d_tools压缩文件
 #### 4.查看是否安装好  
 
     qmake --version
+如果安装好了，会显示下图内容  
+![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p1.png)
 
 ## 二  安装相关软件  
 
