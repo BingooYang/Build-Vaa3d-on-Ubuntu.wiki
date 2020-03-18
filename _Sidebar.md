@@ -1,1 +1,1 @@
-gvbc
+官方[Vaa3D]安装教程(https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Build-Vaa3D-on-Linux)
