@@ -6,4 +6,5 @@
 3.下载这两个文件的百度云链接时，如果中途断网，然后继续下载，下载完成后会出现编译不成功的情况
 
 #### Q2:关于编译(./build.linux j4)问题
-
+1.出现如下图所示问题
+![problem](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/Picture/p4.png)
