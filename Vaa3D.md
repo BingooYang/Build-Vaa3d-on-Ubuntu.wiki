@@ -29,7 +29,7 @@ vaa3d_tools压缩文件
 
     qmake --version
 如果安装好了，会显示下图内容  
-![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p2.png)
+![qmake version](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/Picture/p2.png)
 
 ## 二  安装相关软件  
 
@@ -46,7 +46,7 @@ vaa3d_tools压缩文件
     sudo apt-get install mesa-common-dev  
 
     sudo apt-get install libglu1-mesa-dev 
-![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p3.png) 
+![确认是否安装好](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/Picture/p3.png) 
 
 #### 3.安装 libhdf5-dev  
 
@@ -88,4 +88,4 @@ vaa3d_tools压缩文件
 
     ./build.linux j4
 #### 2.出现下图问题  
-![RUNOOB 图标](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/p1.png)
+![problem](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/Picture/p1.png)
