@@ -19,11 +19,15 @@ vaa3d_tools压缩文件
 
     cd  
 
-    sudo gedit .bashrc  
-
+    sudo gedit .bashrc 
+  
 在.bashrc文件中添加如下文字  
 
     export PATH="/usr/local/Trolltech/Qt-4.7.3/bin:$PATH"  
+
+使更改的内容立即生效
+
+    source ~/.bashrc 
 
 #### 4.查看是否安装好  
 
