@@ -37,6 +37,8 @@ vaa3d_tools压缩文件
 
 ## 二  安装相关软件  
 
+https://blog.csdn.net/DOGIMA/article/details/89671537
+
 #### 1.安装指令  
 
     sudo apt-get install gcc-4.8  
