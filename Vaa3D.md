@@ -70,6 +70,7 @@ vaa3d_tools压缩文件
 #### 3.修改build.linux文件
 
 打开v3d_external中的build.lunux文件，在文件中添加(如果已经添加则忽略不计)
+
     QT4=/usr/local/Trolltech/Qt-4.7.3
     PATH=$QT4/bin:$PATH
     QMAKESPEC=$QT4/mkspecs/linux-g++
