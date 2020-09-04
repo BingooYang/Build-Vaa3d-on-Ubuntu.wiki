@@ -61,13 +61,9 @@ vaa3d_tools压缩文件
 
 #### 1.解压  
 
-将v3d_external.rar和vaa3d_tools.rar解压到本地  
+将v3d_external.rar和vaa3d_tools.rar解压到本地 
 
-如果出现parsing filters is unsupported错误  
-
-则sudo apt-get install unrar  
-
-    sudo apt-get install unar  
+点击文件右键Extract here解压到当前文件夹  
 
 #### 2.移动到home文件夹路径下
   
@@ -78,7 +74,7 @@ vaa3d_tools压缩文件
     PATH=$QT4/bin:$PATH
     QMAKESPEC=$QT4/mkspecs/linux-g++
 
-#### 3.建立链接  
+#### 4.建立链接  
 
     cd vaa3d_tools  
 
