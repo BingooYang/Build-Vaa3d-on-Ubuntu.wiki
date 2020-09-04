@@ -37,7 +37,6 @@ vaa3d_tools压缩文件
 
 ## 二  安装相关软件  
 
-https://blog.csdn.net/DOGIMA/article/details/89671537
 
 #### 1.安装指令  
 
@@ -70,7 +69,14 @@ https://blog.csdn.net/DOGIMA/article/details/89671537
 
     sudo apt-get install unar  
 
-#### 2.移动到home文件夹路径下  
+#### 2.移动到home文件夹路径下
+  
+#### 3.修改build.linux文件
+
+打开v3d_external中的build.lunux文件，在文件中添加(如果已经添加则忽略不计)
+    QT4=/usr/local/Trolltech/Qt-4.7.3
+    PATH=$QT4/bin:$PATH
+    QMAKESPEC=$QT4/mkspecs/linux-g++
 
 #### 3.建立链接  
 
@@ -86,12 +92,16 @@ https://blog.csdn.net/DOGIMA/article/details/89671537
 
 #### 4.编译  
 
-#### 1.先给/v3d_external目录下的build.linux授权  
+#### 1.先给/v3d_external目录下的build.linux授权(也可以忽略这一步)  
 
     sudo chmod 777 build.linux  
 
 然后编译  
 
-    ./build.linux j4
+    ./build.linux -j4
 #### 2.出现下图问题  
 ![problem](https://github.com/BingooYang/Build-Vaa3d-on-Ubuntu/blob/master/Picture/p1.png)
+
+## 四 其他
+
+https://blog.csdn.net/DOGIMA/article/details/89671537
